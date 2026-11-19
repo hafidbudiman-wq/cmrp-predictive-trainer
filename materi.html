@@ -1,0 +1,236 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>CMRP Knowledge Base — SMRP Trainer</title>
+<style>
+:root{--ink:#132c3f;--muted:#5c7080;--line:#dde7eb;--card:#fff;--bg:#f4f8fa;--accent:#126e79;--soft:#e2f2f0;--shadow:0 10px 38px rgba(10,45,65,.06)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:15px/1.7 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink)}a{color:#126b84}header{background:linear-gradient(125deg,#092b40,#126d79);color:white;padding:22px max(24px,calc((100vw - 1200px)/2)) 32px}header a{color:white;text-decoration:none}.small{opacity:.85;font-size:13px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:850;letter-spacing:.02em}.back{border:1px solid #ffffff55;border-radius:10px;padding:8px 12px}h1{font-size:clamp(25px,4.5vw,38px);line-height:1.15;max-width:780px;margin:24px 0 10px}header p{max-width:810px;opacity:.92;margin:0}.shell{max-width:1200px;margin:28px auto;padding:0 20px;display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px;align-items:start}aside{position:sticky;top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;max-height:calc(100vh - 32px);overflow:auto;box-shadow:var(--shadow)}label{display:block;font-size:12px;font-weight:800;color:var(--muted);margin-bottom:6px}input{width:100%;font:inherit;padding:11px 12px;border:1px solid #b8cdd3;border-radius:10px;background:var(--card);color:var(--ink);outline-color:var(--accent)}nav{margin-top:13px;display:grid;gap:3px}nav a{display:block;padding:7px 8px;border-radius:7px;color:var(--ink);font-size:13px;text-decoration:none}nav a:hover{background:var(--soft)}main{min-width:0}section.topic{background:var(--card);padding:24px 28px;border:1px solid var(--line);border-radius:16px;margin-bottom:20px;box-shadow:var(--shadow);scroll-margin-top:20px}h2{margin:0 0 14px;font-size:21px;line-height:1.35}h3{margin-top:18px}p{margin:10px 0}li{margin:5px 0}ul,ol{padding-left:23px}strong{font-weight:750}code{font:90% ui-monospace,SFMono-Regular,Consolas,monospace;padding:2px 5px;background:var(--soft);border-radius:5px;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;display:block;overflow-x:auto;margin:14px 0}th,td{text-align:left;border-bottom:1px solid var(--line);padding:9px 10px;min-width:140px;vertical-align:top}th{background:var(--soft);font-size:13px}blockquote{border-left:4px solid var(--accent);padding-left:14px;color:var(--muted)}.notice{background:#fff9e7;border:1px solid #e4cf91;padding:14px;border-radius:11px;color:#544319}.empty{padding:18px;border:1px dashed var(--line);border-radius:13px;text-align:center}.count{font-size:12px;color:var(--muted);margin-top:8px}footer{text-align:center;padding:30px;color:var(--muted)}.go{display:inline-block;background:white;color:#0a4856!important;border-radius:10px;padding:10px 14px;font-weight:750;margin-top:18px}
+@media(max-width:850px){.shell{grid-template-columns:1fr;margin-top:15px}aside{position:static;max-height:300px}nav{grid-template-columns:1fr 1fr}section.topic{padding:20px 16px}header{padding:20px}}@media(prefers-color-scheme:dark){:root{--ink:#e5f1f5;--muted:#b0c4ca;--line:#2c4e5b;--card:#102e3d;--bg:#081f2b;--accent:#6bc4c0;--soft:#244754;--shadow:none}th{background:#244754}.notice{background:#463d20;color:#f4e4bd;border-color:#786d4f}a{color:#81d2e1}header{background:linear-gradient(125deg,#041824,#0c5361)}.go{background:#e0fcf7;color:#064b5a!important}}
+</style></head><body><header><div class="top"><div class="brand">▣ SMRP / CMRP Trainer</div><a class="back" href="index.html">← Ke aplikasi latihan</a></div><h1>Knowledge Base: Belajar CMRP dengan Konsep</h1><p>Ringkasan hasil pembelajaran dari diskusi SMRP kita, terhubung dengan tema buku Ramesh Gulati. Catatan koreksi, contoh kilang, pilar SMRP, dan strategi ujian dalam satu tempat yang bisa dicari.</p><a href="index.html" class="go">Mulai latihan 110 soal</a></header><div class="shell"><aside><label for="search">Cari materi atau rumus</label><input id="search" placeholder="Mis. wrench time, RCM, MOC..." autocomplete="off"><p class="count" id="count"></p><nav id="nav"><a href="#1-sumber-status-dan-batas-penggunaan">1. Sumber, status, dan batas penggunaan</a><a href="#2-pemetaan-lima-pilar-smrp">2. Pemetaan lima pilar SMRP</a><a href="#3-reliability-fungsi-spesifikasi-dan-mtbf">3. Reliability: fungsi, spesifikasi dan MTBF</a><a href="#4-rcm-fmea-rca-defect-elimination">4. RCM, FMEA, RCA, defect elimination</a><a href="#5-kpi-leading-vs-lagging-dan-measurement-traps">5. KPI, Leading vs Lagging, dan measurement traps</a><a href="#6-wrench-time-work-management">6. Wrench Time &amp; Work Management</a><a href="#7-tpm-delapan-pilar-menurut-gulati">7. TPM: delapan pilar menurut Gulati</a><a href="#8-reliability-culture-organization-leadership-pillar-4">8. Reliability Culture, Organization &amp; Leadership (Pillar 4)</a><a href="#9-change-management-moc-dua-konteks-penting">9. Change Management &amp; MOC — dua konteks penting</a><a href="#10-oee-spc-cpk-process-improvement-dan-constraints">10. OEE, SPC/Cpk, Process Improvement, dan constraints</a><a href="#11-standards-compliance">11. Standards &amp; compliance</a><a href="#12-electrical-reliability-insulation-partial-discharge">12. Electrical reliability: insulation / partial discharge</a><a href="#13-soal-dengan-kunci-yang-perlu-diaudit">13. Soal dengan kunci yang perlu diaudit</a><a href="#14-strategi-latihan-dan-pedoman-review">14. Strategi latihan dan pedoman review</a></nav></aside><main><div class="notice">Dokumen ini adalah ringkasan penjelasan kita, bukan kutipan lengkap, salinan buku, atau standar resmi. Untuk istilah dan ketentuan ujian terbaru, periksa materi SMRP resmi.</div><section class="topic" id="1-sumber-status-dan-batas-penggunaan" data-search="1. Sumber, status, dan batas penggunaan"><h2>1. Sumber, status, dan batas penggunaan</h2><p><strong>Sumber utama yang dibahas:</strong></p>
+<ol>
+<li><em>Maintenance and Reliability Best Practices</em>, Third Edition — Ramesh Gulati (e-book pengguna, 738 halaman PDF). Acuan untuk terminologi dan penjelasan; nomor halaman yang disebut di bawah merujuk ke <strong>nomor halaman PDF</strong>, bukan halaman cetakan.</li>
+<li>SMRP/CMRP Body of Knowledge (BoK) dan Candidate Handbook resmi — kerangka kompetensi yang perlu dikuasai. Gunakan versi resmi terbaru sebelum ujian karena ketentuan dapat berubah.</li>
+<li>PDF latihan CMRP, mock test, dan <em>Comprehensive CMRP Practice Questions and Explanations</em> yang pernah diunggah — <strong>bahan latihan</strong>, bukan otoritas kunci mutlak; sejumlah soal/kunci pernah dipersoalkan.</li>
+<li>Diskusi kasus, screenshot, dan studi kasus yang dilakukan selama persiapan CMRP — sumber contoh penerapan, bukan informasi resmi ujian.</li>
+</ol>
+<p><strong>Klasifikasi isi:</strong> <code>Rujukan Gulati</code> = ditopang bagian buku yang disebut; <code>Analisis/contoh</code> = penjelasan dan aplikasi turunan; <code>Catatan audit</code> = koreksi yang harus ditinjau ulang bila ada data soal tambahan. <strong>Jangan menerbitkan isi lengkap buku atau bank soal pihak ketiga di repository publik.</strong></p>
+</section><section class="topic" id="2-pemetaan-lima-pilar-smrp" data-search="2. Pemetaan lima pilar SMRP"><h2>2. Pemetaan lima pilar SMRP</h2><table>
+<thead>
+<tr>
+  <th>Pilar</th>
+  <th>Fokus kompetensi</th>
+  <th>Bahasan penting dalam diskusi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1 — Business &amp; Management</td>
+  <td>Strategi M&amp;R, risiko, analisis biaya, tujuan bisnis, KPI</td>
+  <td>ROA, ROI/NPV, LCC, indikator leading dan lagging, business alignment</td>
+</tr>
+<tr>
+  <td>2 — Manufacturing Process Reliability</td>
+  <td>Kinerja proses dan eliminasi losses</td>
+  <td>OEE, TEEP, Cpk/SPC, TPM, Six Sigma/Lean, TOC dan MOC proses</td>
+</tr>
+<tr>
+  <td>3 — Equipment Reliability</td>
+  <td>Fungsi dan failure mode aset, strategi menjaga keandalan</td>
+  <td>MTBF, MTTR, MDT, availability, reliability specification, RCM/FMEA/RCA, CBM, reliability growth</td>
+</tr>
+<tr>
+  <td>4 — Organization &amp; Leadership</td>
+  <td>Mengelola orang, struktur, perubahan, budaya</td>
+  <td>Culture–People–Resources, ADKAR, Lewin, Kotter, change agent, hybrid M&amp;R organization</td>
+</tr>
+<tr>
+  <td>5 — Work Management</td>
+  <td>Mengelola siklus pekerjaan maintenance</td>
+  <td>Planning/scheduling, wrench time, work order closure, PM compliance, backlog, material/parts</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Catatan:</strong> Ujian menguji semua pilar. Pembagian 110 soal orisinal di aplikasi publik adalah <strong>22 soal per pilar secara sengaja untuk latihan seimbang</strong> — bukan klaim bobot resmi ujian.</p>
+</section><section class="topic" id="3-reliability-fungsi-spesifikasi-dan-mtbf" data-search="3. Reliability: fungsi, spesifikasi dan MTBF"><h2>3. Reliability: fungsi, spesifikasi dan MTBF</h2><ul>
+<li><strong>Reliability</strong> = probabilitas aset/sistem melaksanakan fungsi yang disyaratkan, selama waktu tertentu, pada kondisi tertentu. Tidak rusak saja belum cukup jika flow, head, pressure atau kualitas kerja sudah tidak memenuhi standar fungsi.</li>
+<li>Elemen spesifikasi reliability menurut Gulati: probabilitas performa berhasil; ekspektasi failure rate; <strong>fungsi/mission</strong>; mission time; operating conditions; environment; serta keterampilan operator/maintainer. Referensi Gulati Bab 6, PDF hlm. 246–247.</li>
+<li><strong>MTBF</strong> mengukur rata-rata <em>operating time</em> antarkegagalan pada aset repairable: <code>MTBF = total operating hours / number of failures</code> (ikuti definisi failure dan exposure). MTBF adalah <strong>measurement</strong>, bukan keseluruhan <em>reliability specification</em>.</li>
+<li>Dalam asumsi laju kegagalan konstan: <code>λ = 1/MTBF</code> dan <code>R(t) = exp(-λt)</code>. Jangan otomatis menggunakan rumus eksponensial bila failure rate berubah menurut usia.</li>
+<li><strong>MTTR</strong> adalah rata-rata waktu aktif memperbaiki aset: <code>MTTR = total active repair time / number of repairs</code>; <strong>MDT</strong> mencakup repair + delay (izin, akses, logistik, tunggu operasi, dll.). Gulati Bab 6, PDF hlm. 220–221.</li>
+<li><strong>Inherent availability</strong> pada asumsi yang sesuai: <code>Ai = MTBF/(MTBF + MTTR)</code>. <strong>Operational availability</strong> memperhitungkan total downtime termasuk administrative/logistic delays; definisi penyebut harus diperjelas.</li>
+<li><strong>Reliability growth</strong> bukan sekadar MTTR turun. Pantau tren kegagalan dan <em>failure intensity</em> terhadap exposure; Duane / Crow-AMSAA merupakan model analisis pertumbuhan. Untuk Crow-AMSAA <code>E[N(t)] = λt^β</code>: <code>β&lt;1</code> penurunan failure intensity, <code>β=1</code> konstan, <code>β&gt;1</code> meningkat (parameter ini jangan disamakan begitu saja dengan beta Weibull).</li>
+</ul>
+<p><strong>Contoh:</strong> Pompa perlu memasok 500 m³/jam pada differential head tertentu. Pompa belum tentu memenuhi fungsi apabila kapasitas aktual turun walau belum pernah trip. <strong>Rujukan Gulati:</strong> Bab 6, PDF hlm. 218–223, 246–247.</p>
+</section><section class="topic" id="4-rcm-fmea-rca-defect-elimination" data-search="4. RCM, FMEA, RCA, defect elimination"><h2>4. RCM, FMEA, RCA, defect elimination</h2><ul>
+<li>RCM berpusat pada <strong>preserve system function</strong>, identifikasi functional failure dan failure modes, evaluasi konsekuensi, lalu pilih task yang applicable &amp; effective. Bukan sekadar meningkatkan jumlah PM.</li>
+<li>PM/PdM task harus dikaitkan dengan failure mode dan kemampuan deteksi/pencegahannya; untuk beberapa failure mode diperlukan redesign, run-to-failure yang dapat dibenarkan, atau tindakan lain.</li>
+<li>FMEA/FMECA bertujuan menstrukturkan failure modes, effects, risk, dan prioritas. Dalam FMEA konvensional <strong>RPN = Severity × Occurrence × Detection</strong>; <em>criticality</em> bukan faktor keempat rumus RPN.</li>
+<li><strong>RCA</strong> mencari akar penyebab fisik, manusia, dan sistem/proses untuk mencegah recurrence. <strong>Defect and Error Elimination (DEE)</strong> menargetkan penghilangan defect sejak sumbernya.</li>
+<li>RCM <strong>dan</strong> DEE sama-sama mendukung maintenance excellence. Bila sebuah soal menyatakan satu pasti salah, lihat konteks serta keseluruhan opsi.</li>
+</ul>
+<p><strong>Contoh:</strong> Seal pompa bocor berulang. Mengganti seal mengembalikan fungsi sementara, tetapi penyelidikan flush, operasi, alignment, workmanship dan desain membantu menurunkan kejadian berulang. <strong>Rujukan Gulati:</strong> Bab 3, Bab 6, Bab 11.</p>
+</section><section class="topic" id="5-kpi-leading-vs-lagging-dan-measurement-traps" data-search="5. KPI, Leading vs Lagging, dan measurement traps"><h2>5. KPI, Leading vs Lagging, dan measurement traps</h2><table>
+<thead>
+<tr>
+  <th>KPI</th>
+  <th>Rumus / makna</th>
+  <th>Klasifikasi umum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>MTBF</td>
+  <td>Operating hours / failures</td>
+  <td>Lagging reliability</td>
+</tr>
+<tr>
+  <td>MTTR</td>
+  <td>Active repair hours / repairs</td>
+  <td>Lagging maintainability</td>
+</tr>
+<tr>
+  <td>MDT</td>
+  <td>Total downtime / downtime events</td>
+  <td>Lagging downtime</td>
+</tr>
+<tr>
+  <td>Ai</td>
+  <td>MTBF / (MTBF + MTTR)</td>
+  <td>Lagging availability, model-specific</td>
+</tr>
+<tr>
+  <td>OEE</td>
+  <td>Availability × Performance × Quality</td>
+  <td>Lagging equipment effectiveness</td>
+</tr>
+<tr>
+  <td>Wrench Time</td>
+  <td>Direct maintenance work time / available craft labor time × 100%</td>
+  <td>Umumnya proses / leading work management</td>
+</tr>
+<tr>
+  <td>Planned Work %</td>
+  <td>Porsi kerja yang direncanakan menurut definisi organisasi</td>
+  <td>Umumnya leading</td>
+</tr>
+<tr>
+  <td>Schedule Compliance</td>
+  <td>Pekerjaan sesuai jadwal / pekerjaan terjadwal menurut definisi</td>
+  <td>Umumnya leading</td>
+</tr>
+<tr>
+  <td>PM Compliance</td>
+  <td>PM yang selesai sesuai kriteria / PM yang jatuh tempo</td>
+  <td>Leading untuk reliability, dapat lagging pada proses eksekusi PM</td>
+</tr>
+<tr>
+  <td>Maintenance cost / RAV</td>
+  <td>Annual maintenance cost / replacement asset value × 100%</td>
+  <td>Umumnya financial result</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Leading</strong> = memantau driver/proses yang memengaruhi hasil ke depan. <strong>Lagging</strong> = hasil yang sudah terjadi. Perspektif menentukan klasifikasi, contoh: PM compliance adalah lagging bagi eksekusi PM bulan lalu, tetapi leading bagi future reliability. <strong>Rujukan Gulati:</strong> Bab 9, PDF hlm. 391–395.</p>
+<p><strong>Koreksi penting Availability:</strong> Jika satu mesin tersedia/beroperasi 16 jam dari total waktu yang menjadi denominator <strong>24 jam</strong>, availability = <code>16/24 = 66,67%</code>, bukan <code>50%</code>. Namun periksa apakah downtime terencana dikeluarkan dari denominator atau ada definisi lain dalam soal.</p>
+<p><strong>ROA:</strong> Umumnya <code>Net Income / Average Total Assets</code> (atau Total Assets sesuai definisi soal). <strong>Revenue / Total Assets</strong> adalah <em>asset turnover</em>, bukan ROA. Kunci pada salah satu PDF latihan yang menyatakan sebaliknya perlu dibetulkan.</p>
+</section><section class="topic" id="6-wrench-time-work-management" data-search="6. Wrench Time &amp; Work Management"><h2>6. Wrench Time &amp; Work Management</h2><p>Gulati menyebut wrench time sebagai <em>tool touch time</em>. <strong>Wrench time (%) = direct maintenance craft labor hours ÷ total available craft labor hours × 100%</strong>. Contoh 4 jam repair langsung pada shift kerja 8 jam = 50%. Waktu menunggu spare part/permit dan berjalan untuk mencari alat bukan wrench time. Book benchmark pada Bab 4 berkisar 25–65% dalam data historis yang dikutip, <strong>bukan standar universal untuk semua kilang</strong>. Rujukan: Bab 4, PDF hlm. 132 dan 152–153.</p>
+<p>Siklus standar: Work Request → Authorize/Prioritize → Plan → Agree Schedule → Release Kit → Execute → Review/Close → Feed Learning. Langkah pembelajaran meliputi pencatatan <em>as-found/as-left</em>, failure coding, parts, waktu aktual, kualitas hasil dan pembaruan job plan/PM. Emergency work boleh memakai jalur khusus yang tetap terkontrol.</p>
+<p><strong>Bedakan:</strong> <code>Log what happened</code> menciptakan histori; <code>Capture/Feed learning</code> mengubah histori menjadi reliability improvement. <strong>Rujukan Gulati:</strong> Bab 4, PDF hlm. 136–140, 152–162; Appendix A, PDF hlm. 693–694.</p>
+</section><section class="topic" id="7-tpm-delapan-pilar-menurut-gulati" data-search="7. TPM: delapan pilar menurut Gulati"><h2>7. TPM: delapan pilar menurut Gulati</h2><ol>
+<li><strong>Autonomous Maintenance (Jishu Hozen)</strong> — operator melakukan inspeksi dan perawatan dasar sesuai kompetensi dan kewenangan.</li>
+<li><strong>Focused Improvement / Kaizen (Kobetsu)</strong> — eliminasi losses dan defect berulang.</li>
+<li><strong>Planned Maintenance</strong> — pekerjaan maintenance spesialis yang terencana.</li>
+<li><strong>Quality Maintenance</strong> — mencegah cacat produk yang dipengaruhi kondisi aset.</li>
+<li><strong>Training &amp; Development</strong> — peningkatan keterampilan operator dan maintainer.</li>
+<li><strong>Design &amp; Early Equipment Management</strong> — lessons learned diintegrasikan sejak desain, build, commissioning.</li>
+<li><strong>Office Improvement</strong> — eliminasi waste dalam proses admin, perencanaan, logistik dan HR.</li>
+<li><strong>Safety, Health &amp; Environment</strong> — keselamatan, kesehatan dan lingkungan.</li>
+</ol>
+<p><strong>5S</strong> ialah fondasi kuat, namun dalam klasifikasi 8 pilar Gulati bukan pilar kesembilan. Gulati menyajikan enam kelompok losses versi buku; jangan otomatis menganggap identik dengan semua klasifikasi <em>Six Big Losses</em> OEE yang lain. <strong>Rujukan:</strong> Bab 7, PDF hlm. 268–273.</p>
+</section><section class="topic" id="8-reliability-culture-organization-leadership-pillar-4" data-search="8. Reliability Culture, Organization &amp; Leadership (Pillar 4)"><h2>8. Reliability Culture, Organization &amp; Leadership (Pillar 4)</h2><p><strong>Reliability Culture</strong> = perilaku bersama lintas Operations, Maintenance, Engineering, Projects, Finance, HR, dan Supply Chain untuk menjaga fungsi, mencegah kerusakan, mengelola risiko dan belajar dari kegagalan. Perubahan dari “repair hero” menjadi “defect prevention” membutuhkan komitmen manajemen, keterlibatan semua fungsi dan reward yang selaras.</p>
+<p><strong>Pertanyaan bank soal:</strong> <em>What are the three most significant constraints when developing an M&amp;R organization?</em> <strong>Pilihan terbaik: Culture / People / Resources.</strong> Ini kunci dari PDF latihan, didukung secara konsep oleh Bab 2 dan 10, tetapi bukan daftar universal yang ditetapkan oleh standar SMRP.</p>
+<ul>
+<li><strong>Culture — mau berubah?</strong> Nilai, kebiasaan, komitmen, trust, respons terhadap anomali, silo antar fungsi.</li>
+<li><strong>People — mampu berubah?</strong> Ketersediaan kompetensi, kepemimpinan, roles, training, engagement, succession.</li>
+<li><strong>Resources — punya sarana?</strong> Waktu, dana, tools, access, teknologi, data, material, man-hour.</li>
+</ul>
+<p>Tiga struktur yang dibandingkan Gulati: <strong>centralized</strong> (spesialisasi/standardisasi), <strong>decentralized</strong> (ownership/respons cepat), dan <strong>hybrid</strong> (menggabungkan keunggulan keduanya). Tidak ada struktur tunggal yang wajib bagi setiap organisasi. <strong>Rujukan Gulati:</strong> Bab 2, PDF hlm. 46–75; Bab 10, PDF hlm. 459–469.</p>
+</section><section class="topic" id="9-change-management-moc-dua-konteks-penting" data-search="9. Change Management &amp; MOC — dua konteks penting"><h2>9. Change Management &amp; MOC — dua konteks penting</h2><p><strong>Organizational Change Management</strong> — perubahan perilaku/proses/organisasi: stakeholder involvement, komunikasi, training, leadership commitment, reinforcement. Model yang disebut Gulati: <strong>ADKAR</strong>, <strong>Kotter 8-step</strong>, <strong>Lewin (unfreeze-change-refreeze)</strong>, <strong>McKinsey 7-S</strong>, dan <strong>Covey 7 Habits</strong>. ADKAR: Awareness, Desire, Knowledge, Ability, Reinforcement. <strong>Rujukan Gulati:</strong> Bab 2, PDF hlm. 72–75.</p>
+<p>Soal tentang penurunan <em>resistance to change</em> biasanya lebih tepat memilih <strong>early involvement / participation</strong> daripada hanya menawarkan insentif. Apresiasi bisa mendukung, tetapi keterlibatan memberi ownership.</p>
+<p><strong>Technical / Process Safety MOC</strong> — alur umum: <code>Define proposed change → Evaluate impacts/hazards → Review &amp; approve → Plan → Implement → Verify (PSSR bila wajib) → Document &amp; close</code>. Ini adalah <strong>ringkasan praktik industri</strong>, bukan kutipan tujuh tahap wajib universal dari Gulati. Jangan mencampur otomatis Organizational Change dengan pengendalian perubahan konfigurasi proses di kilang.</p>
+</section><section class="topic" id="10-oee-spc-cpk-process-improvement-dan-constraints" data-search="10. OEE, SPC/Cpk, Process Improvement, dan constraints"><h2>10. OEE, SPC/Cpk, Process Improvement, dan constraints</h2><ul>
+<li><code>OEE = Availability × Performance × Quality</code>, faktor harus dalam bentuk desimal saat dikalikan. OEE tinggi tidak otomatis membuktikan semua business KPI tinggi.</li>
+<li><strong>Cpk</strong> mengevaluasi kemampuan proses memenuhi batas spesifikasi dengan memperhitungkan posisi mean dan variasi. Rumus umum <code>Cpk = min((USL−μ)/(3σ), (μ−LSL)/(3σ))</code>. Cpk bisa lebih besar dari 1,33 bahkan lebih dari 2 untuk proses sangat capable; bukan persentase dan bukan dibatasi 0–1. Cpk tidak menguji stabilitas proses sendirian; cek control charts.</li>
+<li><strong>SPC</strong> memonitor variasi dan sinyal <em>special cause</em>, bukan menghilangkan defect hanya dengan menggambar chart.</li>
+<li><strong>TOC (Theory of Constraints)</strong> membatasi throughput sesuai bottleneck yang sedang aktif. Contoh seri 150 → 90 → 120 ton/jam; menaikkan kapasitas unit pertama tidak menaikkan batas throughput dari 90 ton/jam. <strong>Ini beda dari constraints dalam pengembangan M&amp;R organization (Culture, People, Resources).</strong> Gulati Bab 11, PDF hlm. 547.</li>
+<li><strong>Six Sigma</strong> DMAIC: Define, Measure, Analyze, Improve, Control. Bedakan pengukuran baseline vs analisis akar penyebab.</li>
+</ul>
+</section><section class="topic" id="11-standards-compliance" data-search="11. Standards &amp; compliance"><h2>11. Standards &amp; compliance</h2><ul>
+<li>ISO <strong>9000</strong> = fundamentals/vocabulary QMS; ISO <strong>9001</strong> = persyaratan QMS yang dapat diaudit untuk sertifikasi; ISO <strong>9004</strong> = panduan sustained success. Soal yang hanya menyebut “ISO 9000” terkadang memakai nama keluarganya, tetapi saat ditanya persyaratan sertifikasi yang lebih spesifik adalah ISO 9001.</li>
+<li><strong>Documented procedures</strong> diperlukan agar ada kontrol versi dan standar yang dapat diaudit, tetapi <strong>tidak cukup</strong> menjamin compliance. Karyawan juga harus paham, terlatih, menjalankan pekerjaan dengan benar, serta ada verifikasi/audit. Rujukan Gulati Bab 12, PDF hlm. 568–569, 608–609.</li>
+</ul>
+</section><section class="topic" id="12-electrical-reliability-insulation-partial-discharge" data-search="12. Electrical reliability: insulation / partial discharge"><h2>12. Electrical reliability: insulation / partial discharge</h2><ul>
+<li>Stator insulation melindungi winding dari short antar-turn/fasa/ground dan harus tahan terhadap electrical, thermal, mechanical, environmental stress.</li>
+<li><strong>Partial discharge</strong> adalah discharge lokal yang hanya menjembatani sebagian isolasi, dapat mengikis insulasi secara progresif. Jawaban “high resistance to partial discharge” merupakan karakteristik yang diinginkan pada pertanyaan material isolasi motor tegangan tinggi.</li>
+<li>Material juga memerlukan abrasion resistance yang baik, moisture/oil resistance sesuai aplikasi, serta kemampuan membuang panas memadai.</li>
+</ul>
+</section><section class="topic" id="13-soal-dengan-kunci-yang-perlu-diaudit" data-search="13. Soal dengan kunci yang perlu diaudit"><h2>13. Soal dengan kunci yang perlu diaudit</h2><table>
+<thead>
+<tr>
+  <th>Tema</th>
+  <th>Kunci bermasalah / jebakan</th>
+  <th>Interpretasi yang benar / catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Return on Assets</td>
+  <td>Salah satu PDF memberi <code>Revenue/Total Assets</code> sebagai ROA</td>
+  <td>ROA lazimnya Net Income/Assets; Revenue/Assets = asset turnover</td>
+</tr>
+<tr>
+  <td>Availability</td>
+  <td>16 jam available dari 24 jam = “50%”</td>
+  <td><code>16/24 = 66.67%</code> bila total 24 jam adalah denominator yang berlaku</td>
+</tr>
+<tr>
+  <td>FMEA RPN</td>
+  <td>Criticality dikalikan sebagai faktor keempat</td>
+  <td>RPN konvensional <code>S × O × D</code>; criticality adalah konsep terkait tetapi tidak faktor keempat</td>
+</tr>
+<tr>
+  <td>Reliability specification</td>
+  <td>MTBF dianggap seluruh spesifikasi</td>
+  <td>Fungsi, waktu, kondisi dan probability sama pentingnya; MTBF hanya ukuran</td>
+</tr>
+<tr>
+  <td>RCM vs DEE</td>
+  <td>Menilai RCM mutlak salah untuk maintenance excellence</td>
+  <td>Keduanya relevan; pilihan “best” tergantung konteks dan opsi soal</td>
+</tr>
+<tr>
+  <td>Compliance</td>
+  <td>“Documented procedures” menjamin compliance</td>
+  <td>Dokumentasi penting, namun perlu pelatihan, implementasi, dan audit</td>
+</tr>
+<tr>
+  <td>Organizational constraints</td>
+  <td>TOC bottleneck dikira sama dengan constraint M&amp;R organization</td>
+  <td>Khusus pengembangan M&amp;R: Culture, People, Resources</td>
+</tr>
+<tr>
+  <td>PM Compliance</td>
+  <td>Selalu leading atau selalu lagging</td>
+  <td>Perspektif proses yang menentukan</td>
+</tr>
+</tbody>
+</table>
+</section><section class="topic" id="14-strategi-latihan-dan-pedoman-review" data-search="14. Strategi latihan dan pedoman review"><h2>14. Strategi latihan dan pedoman review</h2><ol>
+<li>Gunakan <strong>soal orisinal 110</strong> sebagai <em>diagnostic/mocked practice</em> untuk menghindari hafalan kunci dari soal latihan pihak ketiga.</li>
+<li>Mulai <strong>25 soal diagnostik</strong>, evaluasi kesalahan per pilar, lalu ulang area lemah. Lanjutkan mock exam 110 soal dengan 150 menit sesuai format latihan yang digunakan dalam diskusi ini; verifikasi ketentuan terkini ke SMRP resmi.</li>
+<li>Saat ada kata <strong>BEST / MOST / FIRST / NEXT</strong>, prioritaskan konteks, risiko, dan urutan langkah; beberapa jawaban mungkin sama-sama berguna tetapi satu paling cocok.</li>
+<li>Saat hitungan, cek <strong>basis waktu, definisi numerator/denominator, unit, model reliability, dan apakah ada exclusion</strong>.</li>
+<li>Gunakan <strong>Bab/halaman PDF Gulati</strong> yang ditampilkan aplikasi sebagai rute belajar, bukan sebagai klaim setiap kalimat berasal langsung dari buku.</li>
+<li>Target internal 80% simulasi dapat dipakai untuk latihan; itu <strong>bukan passing score resmi SMRP</strong>.</li>
+<li>Progres aplikasi tersimpan lokal di browser. Situs pada dua perangkat <strong>belum</strong> melakukan sinkronisasi otomatis.</li>
+</ol>
+<hr />
+<p><strong>Prinsip akhir:</strong> CMRP mengukur kemampuan mengambil keputusan yang tepat untuk bisnis, proses, aset, orang, dan pelaksanaan maintenance. Belajar konsep dan menguji alasan tiap pilihan lebih penting daripada menghafal kunci.</p>
+</section><div class="empty" id="empty" hidden>Tidak ada materi yang cocok. Coba kata kunci lain.</div></main></div><footer>CMRP Predictive Trainer · Knowledge Base v2.2 · Disusun untuk latihan mandiri</footer><script>
+const search=document.querySelector('#search'),topics=[...document.querySelectorAll('section.topic')],items=[...document.querySelectorAll('nav a')];function filter(){const q=search.value.trim().toLowerCase();let num=0;topics.forEach((s,i)=>{let show=!q||s.textContent.toLowerCase().includes(q);s.hidden=!show;items[i].hidden=!show;if(show)num++});document.querySelector('#count').textContent=num+' dari '+topics.length+' topik tersedia';document.querySelector('#empty').hidden=num>0}search.addEventListener('input',filter);filter();</script></body></html>
