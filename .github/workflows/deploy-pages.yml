@@ -11,13 +11,13 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write  # only to record deployment outcome in deploy-status.json
   pages: write
   id-token: write
 
 concurrency:
   group: cmrp-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -28,14 +28,49 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+      - name: Check static pages
+        run: |
+          test -s index.html
+          test -s materi.html
+          test -s docs/KNOWLEDGE_BASE.md
       - name: Configure GitHub Pages
+        id: pages_config
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload static files
+      - name: Upload static website
         uses: actions/upload-pages-artifact@v4
         with:
           path: .
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Write deployment outcome
+        if: ${{ always() }}
+        env:
+          CONFIG_STATUS: ${{ steps.pages_config.outcome }}
+          DEPLOY_STATUS: ${{ steps.deployment.outcome }}
+          WORKFLOW_SHA: ${{ github.sha }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          d = {
+              "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+              "source_sha": os.getenv('WORKFLOW_SHA', ''),
+              "configure_pages": os.getenv('CONFIG_STATUS', ''),
+              "deploy_pages": os.getenv('DEPLOY_STATUS', ''),
+              "workflow_run": 'https://github.com/hafidbudiman-wq/cmrp-predictive-trainer/actions/runs/'+os.getenv('RUN_ID', ''),
+              "intended_url": 'https://hafidbudiman-wq.github.io/cmrp-predictive-trainer/',
+          }
+          with open('deploy-status.json','w', encoding='utf8') as f:
+              json.dump(d, f, indent=2)
+              f.write('\n')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add deploy-status.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'chore: log CMRP Pages deployment outcome [skip ci]'
+          git push origin HEAD:main
