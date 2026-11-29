@@ -1,28 +1,40 @@
-# CMRP Predictive Trainer V3.0
+# CMRP Predictive Trainer
 
-Aplikasi latihan CMRP independen (tidak berafiliasi/di-endorse SMRP).
+Aplikasi latihan CMRP/SMRP interaktif berbasis HTML statis. Dibuat untuk membantu belajar lima pilar SMRP, **bukan** produk resmi SMRP dan **bukan** bocoran soal sertifikasi.
 
-**Live:** https://hafidbudiman-wq.github.io/cmrp-predictive-trainer/
+## Jalankan
 
-## Fitur
-- **220 soal pilihan ganda orisinal** (2×110): Mock A & Mock B (masing-masing 150 menit), diagnostic 25, drill per pilar dan fungsi BoK.
-- **33 fungsi** dari 5 pilar SMRP sesuai Exam Outline 2026, tag BoK untuk setiap soal Mock B.
-- Pembahasan Bahasa Indonesia dilengkapi rujukan buku *Ramesh Gulati, Maintenance and Reliability Best Practices, 3rd ed.*; parafrasa, bukan kutipan.
-- Kalkulator OEE, MTBF, MTTR, availability, wrench time, Cpk, RPN, EOQ, ROP, reliability series/parallel.
-- Dashboard riwayat belajar tersimpan secara lokal per browser, tanpa akun atau server.
-- `materi.html`: materi ringkasan; `blueprint.html`: blueprint 33 fungsi + pemeriksaan sumber + latihan spesifik.
+- Buka **`index.html`** melalui GitHub Pages, atau unduh `index.html` dan `materi.html` dalam folder yang sama.
+- Klik **📚 Knowledge Base** untuk membuka kumpulan materi dari diskusi pembelajaran.
+- Mulai **Diagnostic 25 soal**, latihan per pilar, atau **Mock 110 soal / 150 menit**.
+- Setelah selesai, baca alasan jawaban, penjelasan Gulati, dan hasil per pilar.
 
-## Batasan
-- Bukan kumpulan soal rahasia/ujian asli, dan skor simulasi bukan peluang lulus atau cut-score resmi.
-- Dokumen PDF yang pengguna unggah tidak disalin ke repository publik.
-- **Kunci PDF pihak ketiga tidak dianggap sudah benar**. Simulasi mengutamakan soal orisinal yang diperiksa, tetapi tetap merupakan bahan belajar nonresmi.
-- Jika data browser dihapus, progres dapat hilang; tidak disinkronkan lintas perangkat.
+## Materi
 
-## Struktur
-- `index.html` — aplikasi latihan
-- `materi.html` — knowledge base
-- `blueprint.html` — BoK function guide dan latihan terarah
-- `docs/KNOWLEDGE_BASE.md` — ringkasan konsep
-- `docs/SOURCE_AUDIT.md` — sumber, provenance, batasan penggunaan
+- `index.html`: aplikasi latihan interaktif (220 soal orisinal, timer, pembahasan, progres lokal).
+- `materi.html`: panduan belajar yang dapat dicari dari browser.
+- `docs/KNOWLEDGE_BASE.md`: catatan terstruktur hasil pembelajaran SMRP/CMRP, termasuk rumus, organisasi, MOC, TPM, dan audit kunci latihan.
 
-[Handbook SMRP (official)](https://smrp.org/wp-content/uploads/2026/10/SMRP-Candidate-Handbook.pdf) | [Official SMRPCO practice tests](https://smrp.org/certification/get-certified/official-smrpco-practice-tests/)
+## Status dan batasan
+
+- Progres tersimpan di **localStorage browser**, bukan database online. Tidak otomatis sinkron antar perangkat.
+- Pembagian 22 soal per pilar adalah **desain latihan seimbang**, bukan distribusi resmi soal ujian.
+- Rujukan Gulati ditulis dalam bentuk **parafrasa**; nomor halaman merujuk ke PDF 738 halaman yang digunakan saat belajar.
+- Buku dan soal pihak ketiga **tidak dimasukkan** ke repository publik.
+- Periksa syarat dan kebijakan ujian melalui [SMRP](https://smrp.org/) yang resmi.
+
+## GitHub Pages
+
+Di repository: **Settings → Pages → Deploy from a branch → main → /(root) → Save**. Setelah GitHub menyatakan Pages aktif, situs akan berada pada `https://hafidbudiman-wq.github.io/cmrp-predictive-trainer/`.
+
+## Catatan
+
+Ringkasan pengetahuan di repo bukan transkrip penuh seluruh percakapan. Ini merangkum poin pembelajaran yang relevan agar dapat diteruskan pada pengembangan berikutnya.
+
+
+## Update V2.3 — 29 November 2026
+- **220 soal orisinal:** 110 Mock A + **110 Mock B baru** (22 per pillar), 34 kartu hafalan.
+- Pilih tombol **Mock B — 110 soal baru** pada beranda, lalu lihat pembahasan di hasil ujian.
+- Knowledge Base diperluas menjadi **21 modul** dengan review referensi unggahan dan batas prediksi soal asli.
+- Soal sumber PDF dipakai sebagai pemetaan topik dan pengujian kualitas; **tidak disalin langsung** ke repository publik.
+- Semua rujukan Gulati pada topik yang tidak dibahas secara eksplisit ditandai sebagai **pengayaan terkait**.
