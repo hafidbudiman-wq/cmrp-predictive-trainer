@@ -1,33 +1,26 @@
-# CMRP V3.0 — Source Audit / Provenance
+# SMRP/CMRP — Source and Quality Audit (V2.3)
 
-## Official exam baseline
-- SMRP Candidate Handbook 2026, CMRP Exam Outline: 5 pillars, 33 second-level functions (1.1–5.11).
-- Real CMRP: 110 single-answer multiple-choice items; 150 minutes; closed-book.
-- Official sample questions: see handbook, do not redistribute.
+This project is a study aid, **not** an official SMRP examination or a collection of confidential exam questions. The 220 public MCQs are original, not copied from the uploaded practice PDFs.
 
-## Provided study source inventory
-1. `Maintenance and Reliability Best Practices 3ed_Ramesh Gulati.pdf`: 738 PDF pages. Primary conceptual reference and chapter/page pointers. Uploaded PDF itself not published.
-2. `Comprehensive CMRP Practice Questions and Explanations.pdf`: 55 pages, 95 case-study/quantitative practice prompts. Content reviewed to map relevant areas, not republished.
-3. `CMRP MOCKUP TEST.pdf`: 151 pages; heavily scanned/visual. Not fully extracted; no claim full ingestion.
-4. `Question from SMRP-1.pdf`: 4 pages, 15 official sample questions; refer to publicly available SMRP Candidate Handbook.
-5. `ilide.info-certified-maintenance-and-reliability-professional-....pdf`: 54 pages, 148 purported exam practice items. Authenticity not verified.
-6. `ilide.info-tralala-....pdf`: 54 pages, appears substantially duplicative of #5. Not counted twice.
-7. `ilide.info-cmrp-exam-....pdf`: 120 pages; known disputed answer key (ROA) and duplication. No automatic import of keys.
+## Uploaded sources reviewed for topic coverage
 
-## Copyright / integrity policy
-- Website does NOT host the uploaded PDF files, PDF question texts or unverified answer keys.
-- Original prompts and original explanatory prose only; source citations identify subjects and reading ranges, not verbatim quotes.
-- No claims of past/actual confidential exam questions or accurate predicted future items.
+| File | Nature | Use / known limits |
+| --- | --- | --- |
+| Maintenance and Reliability Best Practices, 3rd ed. — Gulati.pdf | 738-page reference | Chapter/page pointers to support explanations. Some external formulas are labeled **related** rather than claimed as Gulati text. |
+| Comprehensive CMRP Practice Questions and Explanations.pdf | 95-question practice PDF | Advanced scenarios and quantitative topical coverage; no direct reproduction. Duplicate `(1)` copy observed. |
+| Question from SMRP-1.pdf | 4-page sample-question file | Terminology and concept pattern. Do not infer that hidden exam questions are public. |
+| CMRP MOCKUP TEST.pdf | 151-page Udemy mock | Many pages have minimal selectable text, so keys are not treated as verified. |
+| ilide.info-certified-maintenance-and-reliability-professional...pdf | 148-question practice PDF | Practice themes; third-party keys not guaranteed. |
+| ilide.info-tralala...pdf | 148-question practice PDF | Similar practice themes; keys not guaranteed. |
+| ilide.info-cmrp-exam-pr...pdf | 120-page practice PDF | The PDF marks revenue/assets as ROA for an item; net income/assets is generally ROA, while revenue/assets is asset turnover. Unverified keys not imported. |
+| Screenshots Nov 16–18 | User practice exam screenshots | Flag issues for review, rather than import partially visible questions. |
 
-## V3 changes
-- 110 new original practice questions, one mock exam B, covering all 33 BoK functions, equal 22 per pillar.
-- 110 original questions retained as Mock A; 220 total, plus existing diagnostic and flashcards.
-- 33 added revision cards tagged by BoK function.
-- Two additional calculators: wrench time and Cpk.
-- Detailed answer review includes Gulati mapping.
-- `blueprint.html` documents source provenance, 33 function coverage, and direct links into targeted drills.
-- Browser's local progress data key preserved from V2.2.
+## Evidence rules
+1. Reference chapters and PDF page numbers are navigation aids into the user's e-book copy. The book is **not hosted** in this public repository.
+2. `basis=related` means the uploaded book discusses the neighboring topic, while the specific formula/scenario is model-created enrichment.
+3. Mock exams use exactly 110 questions and a 150-minute clock; these reproduce the **published format**, not the composition or secret items of a future SMRP exam.
+4. Source PDF questions are not automatically correct, even if a key is printed. Test arithmetic, units and assumptions independently.
 
-## Official links
-- https://smrp.org/wp-content/uploads/2026/10/SMRP-Candidate-Handbook.pdf
-- https://smrp.org/certification/get-certified/official-smrpco-practice-tests/
+## External official information
+- [SMRP Candidate Handbook (Oct 2026)](https://smrp.org/wp-content/uploads/2026/10/SMRP-Candidate-Handbook.pdf)
+- [Official SMRPCO Practice Tests](https://smrp.org/certification/get-certified/official-smrpco-practice-tests/)
