@@ -157,6 +157,26 @@ Soal tentang penurunan *resistance to change* biasanya lebih tepat memilih **ear
 **Prinsip akhir:** CMRP mengukur kemampuan mengambil keputusan yang tepat untuk bisnis, proses, aset, orang, dan pelaksanaan maintenance. Belajar konsep dan menguji alasan tiap pilihan lebih penting daripada menghafal kunci. 
 
 
-## Addendum V3.0
+## Tambahan V2.3 — Mock B, 29 November 2026
 
-110 soal orisinal tambahan mencakup 33 fungsi resmi BoK. Rujukan kunci dan soal terbaru terdapat di aplikasi serta `blueprint.html`; baca `SOURCE_AUDIT.md` untuk provenance dan batas verifikasi.
+Aplikasi kini menyediakan **Mock A (110)** dan **Mock B (110 soal orisinal baru)**, masing-masing 22 soal per pilar untuk diagnostic cross-pillar yang seimbang, serta 34 flashcard. Semua soal bersifat latihan, bukan soal SMRP nonpublik. Lihat `materi.html` modul 15–21 untuk penjelasan tambahan.
+
+### Audit sumber belajar yang diunggah
+
+- Gulati ed. 3, 738 halaman: rujukan utama; penjelasan diparafrasekan, tidak didistribusikan sebagai PDF.
+- Comprehensive CMRP Practice Questions and Explanations, 95 soal: digunakan untuk memetakan advanced topics (LCC, OEE, Cpk, TOC, Weibull, ROP, work management).
+- Question from SMRP-1 (4 halaman): sampel tipe kompetensi; tidak disalahartikan sebagai bank ujian nonpublik.
+- File latihan 148 soal, file latihan 120 halaman, dan Udemy mock: inspirasi cakupan dan distraktor, kunci soal tidak dipercaya tanpa verifikasi.
+- Screenshot pengguna: temuan availability, MOC, wrench time, Pillar 4, electrical insulation, SOP compliance.
+
+### Rumus dan jebakan baru
+
+- NPV mempertimbangkan waktu cash flow; simple payback tidak.
+- Reliability series mengalikan komponen wajib, parallel `1−∏(1−Ri)` membutuhkan asumsi independensi.
+- Weibull β<1 menurun, β=1 konstan, β>1 meningkat (hazard).
+- Mean downtime (MDT) mencakup tunggu logistik/administrasi; berbeda dengan active repair MTTR.
+- SPC control limits ≠ process specifications; Cpk menilai centering dan spread dengan asumsi proses stabil.
+- ROP menggabungkan lead-time demand dan safety stock, bukan semata rata-rata pemakaian.
+- Ready backlog weeks = planned/ready maintenance man-hours / effective weekly capacity.
+
+Untuk detail lihat `materi.html` yang menyertakan batas sumber Gulati versus pengayaan teknis.
