@@ -155,3 +155,8 @@ Soal tentang penurunan *resistance to change* biasanya lebih tepat memilih **ear
 ---
 
 **Prinsip akhir:** CMRP mengukur kemampuan mengambil keputusan yang tepat untuk bisnis, proses, aset, orang, dan pelaksanaan maintenance. Belajar konsep dan menguji alasan tiap pilihan lebih penting daripada menghafal kunci. 
+
+
+## Addendum V3.0
+
+110 soal orisinal tambahan mencakup 33 fungsi resmi BoK. Rujukan kunci dan soal terbaru terdapat di aplikasi serta `blueprint.html`; baca `SOURCE_AUDIT.md` untuk provenance dan batas verifikasi.
