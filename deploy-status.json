@@ -1,8 +1,9 @@
 {
-  "checked_at_utc": "2026-11-19T09:58:26.186885+00:00",
-  "source_sha": "1a84c27bfb9a886ca2d90af7af079ad802540500",
-  "configure_pages": "failure",
-  "deploy_pages": "skipped",
-  "workflow_run": "https://github.com/hafidbudiman-wq/cmrp-predictive-trainer/actions/runs/44501258704",
-  "intended_url": "https://hafidbudiman-wq.github.io/cmrp-predictive-trainer/"
+  "checked_at_utc": "2026-11-29T12:49:16.992Z",
+  "source_sha": "0f518ed1c5696d7d2b86ad3ff3eb13c7dbc70af9",
+  "configure_pages": "success",
+  "upload_pages": "success",
+  "deploy_pages": "success",
+  "published_url": "https://hafidbudiman-wq.github.io/cmrp-predictive-trainer/",
+  "workflow_run": "https://github.com/hafidbudiman-wq/cmrp-predictive-trainer/actions/runs/46264221250"
 }
