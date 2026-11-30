@@ -1,40 +1,44 @@
-# CMRP Predictive Trainer
+# CMRP Predictive Trainer — V2.4
 
-Aplikasi latihan CMRP/SMRP interaktif berbasis HTML statis. Dibuat untuk membantu belajar lima pilar SMRP, **bukan** produk resmi SMRP dan **bukan** bocoran soal sertifikasi.
+Aplikasi HTML statis untuk latihan **SMRP/CMRP** berdasarkan lima pilar Body of Knowledge, buku rujukan yang dipelajari pengguna, kasus PDF/screenshot yang diunggah, dan sumber resmi SMRP yang terbuka.
 
-## Jalankan
+> **Bukan aplikasi resmi SMRP, bukan bank soal rahasia, dan pembuatnya tidak mengklaim sebagai pemegang sertifikasi CMRP.** Semua soal yang dipublikasikan ditulis sebagai latihan orisinal. Pembahasan merupakan parafrasa atau analisis; buku PDF/soal pihak ketiga tidak dipublikasikan di repo.
 
-- Buka **`index.html`** melalui GitHub Pages, atau unduh `index.html` dan `materi.html` dalam folder yang sama.
-- Klik **📚 Knowledge Base** untuk membuka kumpulan materi dari diskusi pembelajaran.
-- Mulai **Diagnostic 25 soal**, latihan per pilar, atau **Mock 110 soal / 150 menit**.
-- Setelah selesai, baca alasan jawaban, penjelasan Gulati, dan hasil per pilar.
+## Akses
 
-## Materi
+- **Latihan:** https://hafidbudiman-wq.github.io/cmrp-predictive-trainer/
+- **Knowledge Base:** https://hafidbudiman-wq.github.io/cmrp-predictive-trainer/materi.html
+- **GitHub:** https://github.com/hafidbudiman-wq/cmrp-predictive-trainer
 
-- `index.html`: aplikasi latihan interaktif (220 soal orisinal, timer, pembahasan, progres lokal).
-- `materi.html`: panduan belajar yang dapat dicari dari browser.
-- `docs/KNOWLEDGE_BASE.md`: catatan terstruktur hasil pembelajaran SMRP/CMRP, termasuk rumus, organisasi, MOC, TPM, dan audit kunci latihan.
+Situs dibangun otomatis melalui **GitHub Pages / GitHub Actions** saat `index.html`, `materi.html`, atau dokumen materi diperbarui.
 
-## Status dan batasan
+## Bank latihan V2.4
 
-- Progres tersimpan di **localStorage browser**, bukan database online. Tidak otomatis sinkron antar perangkat.
-- Pembagian 22 soal per pilar adalah **desain latihan seimbang**, bukan distribusi resmi soal ujian.
-- Rujukan Gulati ditulis dalam bentuk **parafrasa**; nomor halaman merujuk ke PDF 738 halaman yang digunakan saat belajar.
-- Buku dan soal pihak ketiga **tidak dimasukkan** ke repository publik.
-- Periksa syarat dan kebijakan ujian melalui [SMRP](https://smrp.org/) yang resmi.
+| Kelompok | Jumlah | Desain |
+|---|---:|---|
+| Mock A | 110 | Versi orisinal awal, tiap pilar 22 |
+| Mock B | 110 | Skenario BoK dan kasus unggahan, tiap pilar 22 |
+| Mock C | 110 | Konsep, kasus dan perhitungan baru, tiap pilar 22 |
+| Mock D | 110 | Variasi penerapan dan perhitungan, tiap pilar 22 |
+| Mock E | 110 | Kasus dan hitungan lanjutan, tiap pilar 22 |
+| Source Challenge | 50 | Topik dari screenshot dan PDF pengguna, 10 per pilar |
+| **Total** | **600** | **120 per pilar** |
 
-## GitHub Pages
+- **56 flashcard**, rumus, pencarian soal, pembahasan, simulasi 150 menit, skor, review per pilar dan riwayat browser.
+- **Perlu dicatat:** sekitar 100 konsep baru memiliki variasi skenario untuk menguji pemahaman berulang, sehingga 600 soal tidak sama dengan 600 konsep unik.
+- Progres disimpan di localStorage perangkat/browser; belum ada sinkron lintas perangkat.
 
-Di repository: **Settings → Pages → Deploy from a branch → main → /(root) → Save**. Setelah GitHub menyatakan Pages aktif, situs akan berada pada `https://hafidbudiman-wq.github.io/cmrp-predictive-trainer/`.
+## Sumber dan audit
 
-## Catatan
+- **Buku pengguna:** *Maintenance and Reliability Best Practices* (Ramesh Gulati, Third Edition, PDF 738 halaman). Referensi bab dan halaman digunakan sebagai **arah membaca**, tidak selalu mendukung setiap rincian soal hitungan.
+- **PDF pengguna:** *Comprehensive CMRP Practice Questions and Explanations* (95 Q); *Question from SMRP-1* (4 halaman); mockup Udemy (151 halaman bergambar); latihan 148 pertanyaan (beberapa salinan duplikat); latihan PDF 120 halaman; tangkapan layar AhaSlides (13 file).
+- **Resmi:** [SMRP Body of Knowledge](https://smrp.org/learning-resources/smrp-library/body-of-knowledge/), [SMRPCO Official Practice Tests](https://smrp.org/certification/get-certified/official-smrpco-practice-tests/), [SMRP Study Materials](https://smrp.org/certification/get-certified/study-materials/).
+- Baca `docs/SOURCE_AUDIT.md` untuk keterbatasan inspeksi, duplikasi dan contoh kunci keliru.
 
-Ringkasan pengetahuan di repo bukan transkrip penuh seluruh percakapan. Ini merangkum poin pembelajaran yang relevan agar dapat diteruskan pada pengembangan berikutnya.
+**Format latihan 110 pertanyaan/150 menit mengikuti format ujian yang dipublikasikan SMRP; proporsi 22 per pilar adalah pilihan desain, bukan blueprint bobot resmi.**
 
+## Panduan GitHub Pages
 
-## Update V2.3 — 29 November 2026
-- **220 soal orisinal:** 110 Mock A + **110 Mock B baru** (22 per pillar), 34 kartu hafalan.
-- Pilih tombol **Mock B — 110 soal baru** pada beranda, lalu lihat pembahasan di hasil ujian.
-- Knowledge Base diperluas menjadi **21 modul** dengan review referensi unggahan dan batas prediksi soal asli.
-- Soal sumber PDF dipakai sebagai pemetaan topik dan pengujian kualitas; **tidak disalin langsung** ke repository publik.
-- Semua rujukan Gulati pada topik yang tidak dibahas secara eksplisit ditandai sebagai **pengayaan terkait**.
+Buka Settings → Pages dan pilih **GitHub Actions** sebagai Build & Deployment source. Workflow `.github/workflows/deploy-pages.yml` menerbitkan HTML statis dari root repository.
+
+Seluruh dokumen di sini adalah catatan belajar, bukan transkrip mentah percakapan.
